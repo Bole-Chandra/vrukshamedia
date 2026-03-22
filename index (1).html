@@ -1,0 +1,1231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="description" content="Vruksha — India's Premier Event Management & Media Production Studio. Weddings, Corporate Events, Photography, Videography, DJ & Catering."/>
+<title>Vruksha — We Create Unforgettable Events</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer"/>
+<style>
+/* ═══════════════════════════════════════════════════════════
+   VRUKSHA — Production Ready CSS
+   Dark Luxury · Gold · 3D Professional
+═══════════════════════════════════════════════════════════ */
+:root {
+  --gold: #d4af37;
+  --gold-l: #f0d060;
+  --gold-d: #a08020;
+  --neon: #c084fc;
+  --neon-d: #9333ea;
+  --dark: #06060e;
+  --d2: #0b0b18;
+  --d3: #111124;
+  --d4: #181830;
+  --d5: #20203c;
+  --w: #fff;
+  --w80: rgba(255,255,255,.8);
+  --w60: rgba(255,255,255,.6);
+  --w30: rgba(255,255,255,.3);
+  --w10: rgba(255,255,255,.07);
+  --fd: 'Cormorant Garamond', serif;
+  --fb: 'DM Sans', sans-serif;
+  --r: 16px;
+  --rs: 10px;
+  --tr: .4s cubic-bezier(.25,.46,.45,.94);
+  --sh: 0 20px 60px rgba(0,0,0,.6);
+  --shg: 0 0 40px rgba(212,175,55,.2);
+  --mw: 1300px;
+}
+*, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior:smooth; scroll-padding-top:78px; }
+body { font-family:var(--fb); background:var(--dark); color:var(--w); overflow-x:hidden; line-height:1.7; }
+a { text-decoration:none; color:inherit; }
+ul { list-style:none; }
+img { max-width:100%; display:block; }
+button { cursor:pointer; border:none; background:none; font-family:inherit; }
+::-webkit-scrollbar { width:4px; }
+::-webkit-scrollbar-track { background:var(--d2); }
+::-webkit-scrollbar-thumb { background:var(--gold); border-radius:3px; }
+::selection { background:var(--gold); color:var(--dark); }
+
+/* ── Layout ── */
+.container { max-width:var(--mw); margin:0 auto; padding:0 28px; }
+.section { padding:120px 0; }
+em { font-style:italic; color:var(--gold); font-family:var(--fd); }
+
+/* ── Buttons ── */
+.btn {
+  display:inline-flex; align-items:center; gap:10px; padding:15px 34px;
+  border-radius:50px; font-weight:600; font-size:.93rem; letter-spacing:.6px;
+  transition:var(--tr); position:relative; overflow:hidden;
+}
+.btn::before {
+  content:''; position:absolute; inset:0; background:rgba(255,255,255,.1);
+  transform:translateX(-101%); transition:var(--tr);
+}
+.btn:hover::before { transform:translateX(0); }
+.btn-primary {
+  background:linear-gradient(135deg,var(--gold),var(--gold-d));
+  color:var(--dark); box-shadow:0 8px 28px rgba(212,175,55,.35);
+}
+.btn-primary:hover { transform:translateY(-3px); box-shadow:0 16px 42px rgba(212,175,55,.55); }
+.btn-ghost { border:2px solid var(--w30); color:var(--w); backdrop-filter:blur(10px); }
+.btn-ghost:hover { border-color:var(--gold); color:var(--gold); transform:translateY(-3px); }
+
+/* ── Section Header ── */
+.sh { text-align:center; margin-bottom:72px; }
+.stag {
+  display:inline-block; font-size:.73rem; font-weight:700; letter-spacing:3.5px;
+  text-transform:uppercase; color:var(--gold); background:rgba(212,175,55,.09);
+  border:1px solid rgba(212,175,55,.26); padding:6px 20px; border-radius:50px; margin-bottom:18px;
+}
+.stitle {
+  font-family:var(--fd); font-size:clamp(2.2rem,4.5vw,3.4rem); font-weight:700;
+  line-height:1.15; margin-bottom:16px;
+}
+.sdesc { color:var(--w60); font-size:1rem; max-width:540px; margin:0 auto; }
+
+/* ═══════════ NAVBAR ═══════════ */
+.navbar {
+  position:fixed; top:0; left:0; right:0; z-index:1000; padding:20px 0; transition:var(--tr);
+}
+.navbar.scrolled {
+  background:rgba(6,6,14,.95); backdrop-filter:blur(24px);
+  border-bottom:1px solid rgba(212,175,55,.12); padding:12px 0;
+  box-shadow:0 4px 32px rgba(0,0,0,.55);
+}
+.nc {
+  max-width:var(--mw); margin:0 auto; padding:0 28px;
+  display:flex; align-items:center; gap:32px;
+}
+.nlogo {
+  display:flex; align-items:center; gap:10px; font-family:var(--fd);
+  font-size:1.7rem; font-weight:700; color:var(--w); margin-right:auto; letter-spacing:.5px;
+}
+.nlogo-icon {
+  width:38px; height:38px; border-radius:10px;
+  background:linear-gradient(135deg,var(--gold),var(--gold-d));
+  display:flex; align-items:center; justify-content:center;
+  font-size:1.1rem; color:var(--dark); animation:spins 12s linear infinite;
+}
+@keyframes spins { to { transform:rotate(360deg); } }
+.nlinks { display:flex; align-items:center; gap:2px; }
+.nl {
+  padding:9px 16px; border-radius:50px; font-size:.87rem; font-weight:500;
+  color:var(--w60); transition:var(--tr); position:relative;
+}
+.nl::after {
+  content:''; position:absolute; bottom:5px; left:50%; width:0; height:2px;
+  background:var(--gold); transform:translateX(-50%); transition:var(--tr); border-radius:1px;
+}
+.nl:hover, .nl.active { color:var(--w); }
+.nl:hover::after, .nl.active::after { width:50%; }
+.ncta {
+  display:inline-flex; align-items:center; padding:10px 22px;
+  background:var(--gold); color:var(--dark); border-radius:50px;
+  font-size:.86rem; font-weight:700; transition:var(--tr); white-space:nowrap;
+}
+.ncta:hover { background:var(--gold-l); box-shadow:0 8px 24px rgba(212,175,55,.45); transform:translateY(-2px); }
+.hbg { display:none; flex-direction:column; gap:5px; width:30px; padding:4px; z-index:1001; }
+.hbg span { display:block; height:2px; background:var(--w); border-radius:2px; transition:var(--tr); }
+.hbg.open span:nth-child(1) { transform:rotate(45deg) translate(5px,5px); }
+.hbg.open span:nth-child(2) { opacity:0; width:0; }
+.hbg.open span:nth-child(3) { transform:rotate(-45deg) translate(5px,-5px); }
+
+/* ═══════════ HERO ═══════════ */
+.hero { min-height:100vh; position:relative; display:flex; align-items:center; overflow:hidden; }
+.hero-bg { position:absolute; inset:0; z-index:0; }
+.hero-slideshow { position:absolute; inset:0; }
+.hero-slide { position:absolute; inset:0; opacity:0; transition:opacity 1.8s ease; }
+.hero-slide.active { opacity:1; }
+.hero-slide img {
+  width:100%; height:100%; object-fit:cover; object-position:center;
+  animation:hzoom 16s ease-in-out infinite alternate;
+}
+@keyframes hzoom { from { transform:scale(1.04); } to { transform:scale(1.15); } }
+.hero-overlay {
+  position:absolute; inset:0;
+  background:linear-gradient(135deg,rgba(6,6,14,.94) 0%,rgba(6,6,14,.6) 55%,rgba(20,8,45,.85) 100%);
+}
+.particles-canvas { position:absolute; inset:0; z-index:1; pointer-events:none; }
+.hero-content {
+  position:relative; z-index:2; max-width:var(--mw); margin:0 auto;
+  padding:140px 28px 80px; width:100%;
+}
+.hbadge {
+  display:inline-flex; align-items:center; gap:8px; font-size:.78rem; font-weight:600;
+  letter-spacing:2px; color:var(--gold); background:rgba(212,175,55,.09);
+  border:1px solid rgba(212,175,55,.35); padding:8px 20px; border-radius:50px;
+  margin-bottom:28px; animation:fup .8s ease both;
+}
+.hero-heading {
+  font-family:var(--fd); font-size:clamp(3.2rem,7.5vw,7rem); font-weight:700;
+  line-height:1.02; margin-bottom:24px; animation:fup .9s ease .1s both;
+  text-shadow:0 4px 40px rgba(0,0,0,.5); max-width:860px;
+}
+.hero-heading em {
+  background:linear-gradient(135deg,var(--gold) 0%,var(--neon) 100%);
+  -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text;
+}
+.hero-sub {
+  font-size:clamp(1rem,2.2vw,1.25rem); color:var(--w60); margin-bottom:42px;
+  animation:fup .9s ease .2s both; max-width:480px; font-weight:300; line-height:1.7;
+}
+.hero-actions { display:flex; gap:16px; flex-wrap:wrap; margin-bottom:80px; animation:fup .9s ease .3s both; }
+.hero-stats { display:flex; align-items:center; gap:36px; animation:fup .9s ease .4s both; }
+.stat { text-align:left; }
+.stat-num { font-family:var(--fd); font-size:2.6rem; font-weight:700; color:var(--gold); line-height:1; }
+.stat-num sup { font-size:1.5rem; vertical-align:super; }
+.stat p { font-size:.72rem; color:var(--w60); margin-top:4px; text-transform:uppercase; letter-spacing:1.5px; }
+.stat-div { width:1px; height:50px; background:var(--w30); }
+.hero-scroll {
+  position:absolute; bottom:32px; left:50%; transform:translateX(-50%);
+  display:flex; flex-direction:column; align-items:center; gap:8px;
+  font-size:.66rem; letter-spacing:2.5px; text-transform:uppercase; color:var(--w60);
+  animation:fup 1.2s ease .6s both; z-index:2;
+}
+.hero-scroll i { animation:bdown 1.8s ease infinite; }
+@keyframes bdown { 0%,100% { transform:translateY(0); } 50% { transform:translateY(8px); } }
+@keyframes fup { from { opacity:0; transform:translateY(36px); } to { opacity:1; transform:translateY(0); } }
+
+/* Slide dots */
+.slide-dots { position:absolute; bottom:76px; left:50%; transform:translateX(-50%); display:flex; gap:9px; z-index:3; }
+.dot { width:8px; height:8px; border-radius:50%; background:var(--w30); border:none; cursor:pointer; transition:var(--tr); }
+.dot.active { background:var(--gold); transform:scale(1.4); }
+
+/* ═══════════ MARQUEE ═══════════ */
+.marquee-strip { background:linear-gradient(90deg,var(--gold-d),var(--gold),var(--gold-l),var(--gold)); padding:13px 0; overflow:hidden; white-space:nowrap; }
+.marquee-inner { display:inline-flex; animation:marq 24s linear infinite; }
+.marquee-inner span { font-size:.75rem; font-weight:700; letter-spacing:2.5px; text-transform:uppercase; color:var(--dark); padding:0 32px; }
+.marquee-inner span i { margin-right:9px; }
+@keyframes marq { from { transform:translateX(0); } to { transform:translateX(-50%); } }
+
+/* ═══════════ SERVICES ═══════════ */
+.services { background:var(--d2); position:relative; overflow:hidden; }
+.services::before {
+  content:''; position:absolute; top:-200px; right:-200px; width:650px; height:650px;
+  background:radial-gradient(circle,rgba(192,132,252,.06) 0%,transparent 70%); pointer-events:none;
+}
+.services::after {
+  content:''; position:absolute; bottom:-200px; left:-200px; width:650px; height:650px;
+  background:radial-gradient(circle,rgba(212,175,55,.06) 0%,transparent 70%); pointer-events:none;
+}
+.services-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; }
+.scard {
+  background:var(--d3); border:1px solid var(--w10); border-radius:var(--r);
+  padding:36px 28px; position:relative; overflow:hidden; transition:var(--tr);
+  cursor:default; transform-style:preserve-3d; perspective:800px;
+  transform:translateZ(0);
+}
+.scard::before {
+  content:''; position:absolute; inset:0;
+  background:linear-gradient(135deg,rgba(212,175,55,.05),rgba(192,132,252,.04));
+  opacity:0; transition:var(--tr);
+}
+.scard:hover {
+  transform:translateY(-10px) rotateX(2deg) rotateY(-1deg);
+  border-color:rgba(212,175,55,.32);
+  box-shadow:0 32px 72px rgba(0,0,0,.48),var(--shg),inset 0 1px 0 rgba(212,175,55,.12);
+}
+.scard:hover::before { opacity:1; }
+.scard-line {
+  position:absolute; bottom:0; left:0; height:3px; width:0;
+  background:linear-gradient(90deg,var(--gold),var(--neon));
+  transition:width .5s ease;
+}
+.scard:hover .scard-line { width:100%; }
+.scard-icon-wrap { position:relative; width:66px; height:66px; margin-bottom:22px; }
+.scard-icon-bg {
+  position:absolute; inset:0;
+  background:linear-gradient(135deg,rgba(212,175,55,.15),rgba(192,132,252,.08));
+  border-radius:16px; border:1px solid rgba(212,175,55,.2); transition:var(--tr);
+}
+.scard:hover .scard-icon-bg { background:linear-gradient(135deg,rgba(212,175,55,.28),rgba(192,132,252,.18)); border-color:rgba(212,175,55,.5); }
+.scard-icon { position:relative; font-size:1.5rem; color:var(--gold); line-height:66px; width:100%; text-align:center; transition:var(--tr); }
+.scard:hover .scard-icon { color:var(--gold-l); transform:scale(1.2) rotate(-6deg); }
+.scard h3 { font-size:1rem; font-weight:700; margin-bottom:10px; color:var(--w); transition:var(--tr); }
+.scard:hover h3 { color:var(--gold-l); }
+.scard p { font-size:.87rem; color:var(--w60); line-height:1.7; }
+
+/* ═══════════ STATS BAND ═══════════ */
+.stats-band { background:var(--d3); border-top:1px solid var(--w10); border-bottom:1px solid var(--w10); padding:72px 0; }
+.stats-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:0; }
+.stat-item {
+  text-align:center; padding:0 24px;
+  border-right:1px solid var(--w10); position:relative;
+}
+.stat-item:last-child { border-right:none; }
+.stat-icon { font-size:2rem; color:var(--gold); margin-bottom:14px; }
+.stat-big { font-family:var(--fd); font-size:clamp(2.4rem,4vw,3.6rem); font-weight:700; color:var(--gold); line-height:1; }
+.stat-big sup { font-size:1.6rem; }
+.stat-label { font-size:.78rem; color:var(--w60); text-transform:uppercase; letter-spacing:1.5px; margin-top:6px; }
+
+/* ═══════════ GALLERY ═══════════ */
+.gallery { background:var(--dark); position:relative; }
+.gfilters { display:flex; justify-content:center; gap:10px; flex-wrap:wrap; margin-bottom:42px; }
+.fbtn {
+  padding:9px 24px; border-radius:50px; font-size:.83rem; font-weight:600;
+  color:var(--w60); background:var(--d3); border:1px solid var(--w10); transition:var(--tr);
+}
+.fbtn:hover, .fbtn.active { background:var(--gold); color:var(--dark); border-color:var(--gold); box-shadow:0 6px 20px rgba(212,175,55,.3); }
+.ggrid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-bottom:80px; }
+.gi { position:relative; border-radius:var(--rs); overflow:hidden; aspect-ratio:4/3; cursor:pointer; }
+.gi img { width:100%; height:100%; object-fit:cover; transition:transform .7s ease; }
+.gi:hover img { transform:scale(1.12); }
+.gi-overlay {
+  position:absolute; inset:0;
+  background:linear-gradient(to bottom,transparent 30%,rgba(6,6,14,.92) 100%);
+  display:flex; flex-direction:column; align-items:center; justify-content:center;
+  opacity:0; transition:var(--tr); gap:10px;
+}
+.gi-overlay i {
+  font-size:1.4rem; color:var(--gold); background:rgba(255,255,255,.1);
+  width:50px; height:50px; display:flex; align-items:center; justify-content:center;
+  border-radius:50%; backdrop-filter:blur(6px); border:1px solid rgba(212,175,55,.35); transition:var(--tr);
+}
+.gi-overlay span { font-size:.82rem; font-weight:600; color:var(--w); letter-spacing:1px; }
+.gi:hover .gi-overlay { opacity:1; }
+.gi.hidden { display:none; }
+
+/* Videos */
+.videos-section { margin-top:20px; }
+.videos-title { font-family:var(--fd); font-size:1.9rem; font-weight:700; text-align:center; margin-bottom:38px; }
+.vgrid { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; }
+.vwrap {
+  border-radius:var(--r); overflow:hidden; border:1px solid var(--w10);
+  background:var(--d3); transition:var(--tr);
+}
+.vwrap:hover { border-color:rgba(212,175,55,.32); box-shadow:var(--shg); transform:translateY(-6px); }
+.vwrap iframe { width:100%; aspect-ratio:16/9; display:block; }
+.vlabel { padding:12px 16px; font-size:.82rem; font-weight:600; color:var(--w60); text-align:center; }
+
+/* ═══════════ ABOUT ═══════════ */
+.about { background:var(--d2); position:relative; overflow:hidden; }
+.about::before {
+  content:''; position:absolute; top:50%; left:-300px; width:700px; height:700px;
+  background:radial-gradient(circle,rgba(212,175,55,.04) 0%,transparent 70%);
+  transform:translateY(-50%); pointer-events:none;
+}
+.about-grid { display:grid; grid-template-columns:1fr 1fr; gap:88px; align-items:center; }
+.about-left .stag { text-align:left; }
+.about-left .stitle { text-align:left; }
+.about-desc { color:var(--w60); font-size:.97rem; margin-bottom:20px; line-height:1.85; }
+.about-pillars { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:36px; }
+.pillar {
+  display:flex; align-items:center; gap:12px; background:var(--d3);
+  border:1px solid rgba(212,175,55,.12); border-radius:var(--rs); padding:14px 16px;
+  font-size:.87rem; font-weight:600; transition:var(--tr);
+}
+.pillar:hover { border-color:rgba(212,175,55,.38); background:rgba(212,175,55,.06); transform:translateX(4px); }
+.pillar i { color:var(--gold); font-size:1.05rem; width:18px; text-align:center; }
+
+/* About right — 3D cards */
+.about-visual { display:flex; align-items:center; justify-content:center; }
+.about-3d-wrap {
+  position:relative; width:100%; max-width:460px;
+  perspective:900px;
+}
+.about-3d-card {
+  background:linear-gradient(135deg,var(--d3),var(--d4));
+  border:1px solid rgba(212,175,55,.18); border-radius:22px; padding:40px;
+  box-shadow:0 40px 80px rgba(0,0,0,.5),var(--shg);
+  transform:rotateY(-8deg) rotateX(4deg);
+  transition:transform .5s ease;
+}
+.about-3d-card:hover { transform:rotateY(0deg) rotateX(0deg); }
+.about-values { display:flex; flex-direction:column; gap:22px; }
+.about-value-item { display:flex; align-items:flex-start; gap:16px; }
+.avi-icon {
+  width:48px; height:48px; border-radius:12px; display:flex; align-items:center;
+  justify-content:center; font-size:1.15rem; flex-shrink:0;
+}
+.avi-icon.gold { background:rgba(212,175,55,.15); color:var(--gold); }
+.avi-icon.neon { background:rgba(192,132,252,.15); color:var(--neon); }
+.avi-icon.teal { background:rgba(52,211,153,.15); color:#34d399; }
+.avi-icon.rose { background:rgba(244,63,94,.15); color:#f43f5e; }
+.avi-text h4 { font-size:.97rem; font-weight:700; margin-bottom:4px; }
+.avi-text p { font-size:.82rem; color:var(--w60); line-height:1.6; }
+
+/* ═══════════ CONTACT ═══════════ */
+.contact { background:var(--dark); position:relative; overflow:hidden; }
+.contact::before {
+  content:''; position:absolute; top:-300px; right:-300px; width:800px; height:800px;
+  background:radial-gradient(circle,rgba(192,132,252,.04) 0%,transparent 70%); pointer-events:none;
+}
+.contact-wrap { max-width:720px; margin:0 auto; }
+.contact-cards { display:flex; flex-direction:column; gap:15px; }
+.ccard {
+  display:flex; align-items:center; gap:18px; padding:20px 24px; border-radius:var(--r);
+  background:var(--d3); border:1px solid var(--w10); transition:var(--tr);
+}
+.ccard:hover { transform:translateX(8px); border-color:rgba(212,175,55,.34); box-shadow:0 12px 32px rgba(0,0,0,.3); }
+.ccard-icon {
+  width:50px; height:50px; border-radius:12px; display:flex; align-items:center;
+  justify-content:center; font-size:1.15rem; flex-shrink:0;
+}
+.ccard.phone .ccard-icon { background:rgba(52,211,153,.13); color:#34d399; }
+.ccard.email .ccard-icon { background:rgba(96,165,250,.13); color:#60a5fa; }
+.ccard.wa .ccard-icon { background:rgba(74,222,128,.13); color:#4ade80; }
+.ccard.ig .ccard-icon { background:rgba(244,63,94,.13); color:#f43f5e; }
+.ccard-body { display:flex; flex-direction:column; gap:2px; flex:1; }
+.ccard-label { font-size:.7rem; color:var(--w60); text-transform:uppercase; letter-spacing:1.5px; }
+.ccard-value { font-size:.95rem; font-weight:600; color:var(--w); }
+.ccard-arrow { color:var(--w30); font-size:.85rem; transition:var(--tr); }
+.ccard:hover .ccard-arrow { color:var(--gold); transform:translateX(5px); }
+
+/* ═══════════ FOOTER ═══════════ */
+.footer { background:var(--d2); border-top:1px solid var(--w10); }
+.footer-top { padding:80px 0 48px; }
+.footer-grid { display:grid; grid-template-columns:1.8fr 1fr 1fr 1fr; gap:48px; }
+.fbrand .nlogo { margin-bottom:16px; display:inline-flex; }
+.fbrand p { font-size:.87rem; color:var(--w60); line-height:1.82; margin-bottom:24px; max-width:280px; }
+.fsoc { display:flex; gap:11px; }
+.fsoc a {
+  width:42px; height:42px; border-radius:50%; background:var(--d3);
+  border:1px solid var(--w10); display:flex; align-items:center; justify-content:center;
+  font-size:.97rem; color:var(--w60); transition:var(--tr);
+}
+.fsoc a:hover { background:var(--gold); color:var(--dark); border-color:var(--gold); transform:translateY(-3px); box-shadow:0 8px 20px rgba(212,175,55,.3); }
+.flc h4 { font-size:.82rem; font-weight:700; text-transform:uppercase; letter-spacing:2px; color:var(--gold); margin-bottom:20px; }
+.flc ul { display:flex; flex-direction:column; gap:10px; }
+.flc a { font-size:.86rem; color:var(--w60); transition:var(--tr); display:flex; align-items:center; gap:8px; }
+.flc a:hover { color:var(--gold); transform:translateX(5px); }
+.flc a i { width:14px; font-size:.78rem; }
+.footer-bot { border-top:1px solid rgba(255,255,255,.06); padding:20px 0; }
+.footer-bot p { text-align:center; font-size:.8rem; color:var(--w60); }
+.heart { color:#e74c3c; display:inline-block; animation:hb 1.6s ease infinite; }
+@keyframes hb { 0%,100% { transform:scale(1); } 50% { transform:scale(1.35); } }
+
+/* ═══════════ LIGHTBOX ═══════════ */
+.lbbd { position:fixed; inset:0; background:rgba(0,0,0,.95); z-index:2000; opacity:0; pointer-events:none; transition:var(--tr); backdrop-filter:blur(12px); }
+.lbbd.on { opacity:1; pointer-events:all; }
+.lb { position:fixed; inset:0; z-index:2001; display:flex; align-items:center; justify-content:center; opacity:0; pointer-events:none; transition:var(--tr); }
+.lb.on { opacity:1; pointer-events:all; }
+.lbc { text-align:center; max-width:90vw; }
+.lbc img { max-height:82vh; max-width:90vw; object-fit:contain; border-radius:var(--rs); box-shadow:0 32px 80px rgba(0,0,0,.8); transform:scale(.88); transition:var(--tr); }
+.lb.on .lbc img { transform:scale(1); }
+#lbcap { margin-top:14px; color:var(--w60); font-size:.9rem; }
+.lbx, .lbp, .lbn {
+  position:absolute; width:48px; height:48px; border-radius:50%;
+  background:rgba(255,255,255,.1); border:1px solid rgba(255,255,255,.18); color:var(--w);
+  font-size:.95rem; display:flex; align-items:center; justify-content:center; transition:var(--tr); backdrop-filter:blur(6px);
+}
+.lbx { top:24px; right:24px; }
+.lbp { left:20px; top:50%; transform:translateY(-50%); }
+.lbn { right:20px; top:50%; transform:translateY(-50%); }
+.lbx:hover,.lbp:hover,.lbn:hover { background:var(--gold); color:var(--dark); border-color:var(--gold); }
+
+/* ═══════════ BACK TO TOP ═══════════ */
+.btt {
+  position:fixed; bottom:30px; right:30px; width:48px; height:48px; border-radius:50%;
+  background:var(--gold); color:var(--dark); font-size:.95rem; display:flex; align-items:center;
+  justify-content:center; z-index:900; opacity:0; pointer-events:none; transform:translateY(22px);
+  transition:var(--tr); box-shadow:0 8px 24px rgba(212,175,55,.4);
+}
+.btt.on { opacity:1; pointer-events:all; transform:translateY(0); }
+.btt:hover { background:var(--gold-l); transform:translateY(-4px); box-shadow:0 14px 32px rgba(212,175,55,.58); }
+
+/* ═══════════ REVEAL ═══════════ */
+.rv { opacity:0; transform:translateY(42px); transition:opacity .75s ease, transform .75s ease; }
+.rv.vis { opacity:1; transform:translateY(0); }
+.rv[data-d="1"] { transition-delay:.08s; }
+.rv[data-d="2"] { transition-delay:.16s; }
+.rv[data-d="3"] { transition-delay:.24s; }
+.rv[data-d="4"] { transition-delay:.32s; }
+.rv[data-d="5"] { transition-delay:.40s; }
+.rv[data-d="6"] { transition-delay:.48s; }
+.rv[data-d="7"] { transition-delay:.56s; }
+.rv[data-d="8"] { transition-delay:.64s; }
+
+/* ═══════════ RESPONSIVE ═══════════ */
+@media (max-width:1024px) {
+  .services-grid { grid-template-columns:repeat(2,1fr); }
+  .about-grid { grid-template-columns:1fr; gap:52px; }
+  .footer-grid { grid-template-columns:1fr 1fr; }
+  .vgrid { grid-template-columns:repeat(2,1fr); }
+  .stats-grid { grid-template-columns:repeat(2,1fr); }
+  .stat-item:nth-child(2) { border-right:none; }
+  .stat-item { border-bottom:1px solid var(--w10); padding:28px 24px; }
+  .stat-item:nth-child(3), .stat-item:nth-child(4) { border-bottom:none; }
+}
+@media (max-width:768px) {
+  .nlinks {
+    display:none; position:fixed; top:0; left:0; right:0; bottom:0;
+    background:rgba(6,6,14,.97); flex-direction:column; justify-content:center;
+    align-items:center; gap:8px; backdrop-filter:blur(22px); z-index:999;
+  }
+  .nlinks.open { display:flex; }
+  .nlinks.open .nl { font-size:1.5rem; padding:14px 24px; color:var(--w); }
+  .ncta { display:none; }
+  .hbg { display:flex; }
+  .section { padding:80px 0; }
+  .services-grid { grid-template-columns:1fr; }
+  .ggrid { grid-template-columns:repeat(2,1fr); }
+  .vgrid { grid-template-columns:1fr; }
+  .about-pillars { grid-template-columns:1fr; }
+  .footer-grid { grid-template-columns:1fr; }
+  .hero-stats { gap:18px; }
+  .stat-num { font-size:2rem; }
+  .lbp { left:10px; }
+  .lbn { right:10px; }
+  .about-3d-card { transform:none; padding:28px; }
+}
+@media (max-width:480px) {
+  .ggrid { grid-template-columns:1fr; }
+  .hero-actions { flex-direction:column; }
+  .btn { width:100%; justify-content:center; }
+  .hero-stats { flex-wrap:wrap; }
+  .stat-div { display:none; }
+  .stats-grid { grid-template-columns:1fr 1fr; }
+  .stat-item { border-right:1px solid var(--w10); border-bottom:1px solid var(--w10); }
+  .stat-item:nth-child(2n) { border-right:none; }
+  .stat-item:nth-child(3), .stat-item:nth-child(4) { border-bottom:none; }
+}
+</style>
+</head>
+<body>
+
+<!-- ══════════ NAVBAR ══════════ -->
+<nav class="navbar" id="navbar">
+  <div class="nc">
+    <a href="#home" class="nlogo">
+      <span class="nlogo-icon">✦</span>
+      <span>Vruksha</span>
+    </a>
+    <ul class="nlinks" id="nlinks">
+      <li><a href="#home" class="nl active">Home</a></li>
+      <li><a href="#services" class="nl">Services</a></li>
+      <li><a href="#gallery" class="nl">Gallery</a></li>
+      <li><a href="#about" class="nl">About Us</a></li>
+      <li><a href="#contact" class="nl">Contact</a></li>
+    </ul>
+    <a href="#contact" class="ncta">Get a Quote</a>
+    <button class="hbg" id="hbg" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ══════════ HERO ══════════ -->
+<section class="hero" id="home">
+  <div class="hero-bg">
+    <div class="hero-slideshow" id="slideshow">
+      <div class="hero-slide active">
+        <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=1920&q=80" alt="Grand Event" loading="eager"/>
+      </div>
+      <div class="hero-slide">
+        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=1920&q=80" alt="Wedding" loading="lazy"/>
+      </div>
+      <div class="hero-slide">
+        <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=1920&q=80" alt="Corporate Event" loading="lazy"/>
+      </div>
+      <div class="hero-slide">
+        <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=1920&q=80" alt="Party Night" loading="lazy"/>
+      </div>
+    </div>
+    <canvas class="particles-canvas" id="ptcCanvas"></canvas>
+    <div class="hero-overlay"></div>
+  </div>
+  <div class="hero-content">
+    <div class="hbadge"><i class="fas fa-leaf"></i> India's Premier Event Studio — Vruksha</div>
+    <h1 class="hero-heading">We Create<br/><em>Unforgettable</em><br/>Events</h1>
+    <p class="hero-sub">Complete Event Solutions — Planning, Media &amp; Production.</p>
+    <div class="hero-actions">
+      <a href="#contact" class="btn btn-primary"><span>Contact Us</span><i class="fas fa-arrow-right"></i></a>
+      <a href="#services" class="btn btn-ghost"><span>Our Services</span></a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat">
+        <div class="stat-num"><span class="ctr" data-t="500">0</span><sup>+</sup></div>
+        <p>Events Done</p>
+      </div>
+      <div class="stat-div"></div>
+      <div class="stat">
+        <div class="stat-num"><span class="ctr" data-t="8">0</span><sup>+</sup></div>
+        <p>Years Active</p>
+      </div>
+      <div class="stat-div"></div>
+      <div class="stat">
+        <div class="stat-num"><span class="ctr" data-t="98">0</span><sup>%</sup></div>
+        <p>Happy Clients</p>
+      </div>
+    </div>
+  </div>
+  <div class="slide-dots" id="slideDots"></div>
+  <a href="#services" class="hero-scroll" aria-label="Scroll down">
+    <span>Scroll Down</span><i class="fas fa-chevron-down"></i>
+  </a>
+</section>
+
+<!-- ══════════ MARQUEE ══════════ -->
+<div class="marquee-strip" aria-hidden="true">
+  <div class="marquee-inner">
+    <span><i class="fas fa-star"></i>Weddings</span>
+    <span><i class="fas fa-star"></i>Corporate Events</span>
+    <span><i class="fas fa-star"></i>Photography</span>
+    <span><i class="fas fa-star"></i>Videography</span>
+    <span><i class="fas fa-star"></i>DJ &amp; Music</span>
+    <span><i class="fas fa-star"></i>Catering</span>
+    <span><i class="fas fa-star"></i>Lighting</span>
+    <span><i class="fas fa-star"></i>College Fests</span>
+    <span><i class="fas fa-star"></i>Weddings</span>
+    <span><i class="fas fa-star"></i>Corporate Events</span>
+    <span><i class="fas fa-star"></i>Photography</span>
+    <span><i class="fas fa-star"></i>Videography</span>
+    <span><i class="fas fa-star"></i>DJ &amp; Music</span>
+    <span><i class="fas fa-star"></i>Catering</span>
+    <span><i class="fas fa-star"></i>Lighting</span>
+    <span><i class="fas fa-star"></i>College Fests</span>
+  </div>
+</div>
+
+<!-- ══════════ SERVICES ══════════ -->
+<section class="services section" id="services">
+  <div class="container">
+    <div class="sh rv">
+      <span class="stag">What We Do</span>
+      <h2 class="stitle">Our <em>Premium</em> Services</h2>
+      <p class="sdesc">From concept to execution — we handle every detail so you can enjoy every moment.</p>
+    </div>
+    <div class="services-grid">
+      <div class="scard rv" data-d="1">
+        <div class="scard-icon-wrap"><div class="scard-icon-bg"></div><i class="fas fa-calendar-check scard-icon"></i></div>
+        <h3>Event Organizing &amp; Planning</h3>
+        <p>End-to-end event management — from venue selection to flawless execution. Every detail, perfectly planned.</p>
+        <div class="scard-line"></div>
+      </div>
+      <div class="scard rv" data-d="2">
+        <div class="scard-icon-wrap"><div class="scard-icon-bg"></div><i class="fas fa-film scard-icon"></i></div>
+        <h3>Photo &amp; Video Editing</h3>
+        <p>Cinematic edits, color grading &amp; retouching that transform raw captures into timeless masterpieces.</p>
+        <div class="scard-line"></div>
+      </div>
+      <div class="scard rv" data-d="3">
+        <div class="scard-icon-wrap"><div class="scard-icon-bg"></div><i class="fas fa-palette scard-icon"></i></div>
+        <h3>Creative Design &amp; Branding</h3>
+        <p>Stunning posters, invitations, logos &amp; brand kits that make your event visually unforgettable.</p>
+        <div class="scard-line"></div>
+      </div>
+      <div class="scard rv" data-d="4">
+        <div class="scard-icon-wrap"><div class="scard-icon-bg"></div><i class="fas fa-utensils scard-icon"></i></div>
+        <h3>Food &amp; Catering Services</h3>
+        <p>Curated multi-cuisine menus crafted by expert chefs — from intimate dinners to grand banquets.</p>
+        <div class="scard-line"></div>
+      </div>
+      <div class="scard rv" data-d="5">
+        <div class="scard-icon-wrap"><div class="scard-icon-bg"></div><i class="fas fa-camera scard-icon"></i></div>
+        <h3>Photography</h3>
+        <p>Candid, portrait &amp; editorial photography — capturing every precious moment with artistic precision.</p>
+        <div class="scard-line"></div>
+      </div>
+      <div class="scard rv" data-d="6">
+        <div class="scard-icon-wrap"><div class="scard-icon-bg"></div><i class="fas fa-video scard-icon"></i></div>
+        <h3>Videography</h3>
+        <p>Aerial shots, 4K cinematography &amp; live event recording — relive every memory in stunning detail.</p>
+        <div class="scard-line"></div>
+      </div>
+      <div class="scard rv" data-d="7">
+        <div class="scard-icon-wrap"><div class="scard-icon-bg"></div><i class="fas fa-volume-up scard-icon"></i></div>
+        <h3>Sound Systems</h3>
+        <p>Pro-grade audio setup for any venue size — crystal-clear PA systems, microphones &amp; acoustics.</p>
+        <div class="scard-line"></div>
+      </div>
+      <div class="scard rv" data-d="8">
+        <div class="scard-icon-wrap"><div class="scard-icon-bg"></div><i class="fas fa-lightbulb scard-icon"></i></div>
+        <h3>Lighting Setup</h3>
+        <p>Dramatic stage lighting, LED décor &amp; ambiance lighting that transforms any space into magic.</p>
+        <div class="scard-line"></div>
+      </div>
+      <div class="scard rv" data-d="9">
+        <div class="scard-icon-wrap"><div class="scard-icon-bg"></div><i class="fas fa-music scard-icon"></i></div>
+        <h3>DJ &amp; Music</h3>
+        <p>Professional DJs, live bands &amp; curated playlists — the soundtrack to your perfect celebration.</p>
+        <div class="scard-line"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ STATS BAND ══════════ -->
+<div class="stats-band">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat-item rv" data-d="1">
+        <div class="stat-icon"><i class="fas fa-calendar-check"></i></div>
+        <div class="stat-big"><span class="ctr2" data-t="500">0</span><sup>+</sup></div>
+        <div class="stat-label">Events Delivered</div>
+      </div>
+      <div class="stat-item rv" data-d="2">
+        <div class="stat-icon"><i class="fas fa-clock"></i></div>
+        <div class="stat-big"><span class="ctr2" data-t="8">0</span><sup>+</sup></div>
+        <div class="stat-label">Years of Excellence</div>
+      </div>
+      <div class="stat-item rv" data-d="3">
+        <div class="stat-icon"><i class="fas fa-smile"></i></div>
+        <div class="stat-big"><span class="ctr2" data-t="98">0</span><sup>%</sup></div>
+        <div class="stat-label">Client Satisfaction</div>
+      </div>
+      <div class="stat-item rv" data-d="4">
+        <div class="stat-icon"><i class="fas fa-trophy"></i></div>
+        <div class="stat-big"><span class="ctr2" data-t="15">0</span><sup>+</sup></div>
+        <div class="stat-label">Awards Won</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════ GALLERY ══════════ -->
+<section class="gallery section" id="gallery">
+  <div class="container">
+    <div class="sh rv">
+      <span class="stag">Our Work</span>
+      <h2 class="stitle">The <em>Gallery</em></h2>
+      <p class="sdesc">A glimpse into the moments we've crafted and the memories we've preserved.</p>
+    </div>
+    <div class="gfilters rv">
+      <button class="fbtn active" data-f="all">All</button>
+      <button class="fbtn" data-f="weddings">Weddings</button>
+      <button class="fbtn" data-f="parties">Parties</button>
+      <button class="fbtn" data-f="corporate">Corporate</button>
+      <button class="fbtn" data-f="college">College Events</button>
+    </div>
+    <div class="ggrid" id="ggrid">
+      <div class="gi rv" data-c="weddings">
+        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=700&q=80" alt="Wedding Ceremony" loading="lazy"/>
+        <div class="gi-overlay"><i class="fas fa-expand"></i><span>Wedding Ceremony</span></div>
+      </div>
+      <div class="gi rv" data-c="parties">
+        <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=700&q=80" alt="Birthday Bash" loading="lazy"/>
+        <div class="gi-overlay"><i class="fas fa-expand"></i><span>Birthday Bash</span></div>
+      </div>
+      <div class="gi rv" data-c="corporate">
+        <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=700&q=80" alt="Corporate Summit" loading="lazy"/>
+        <div class="gi-overlay"><i class="fas fa-expand"></i><span>Corporate Summit</span></div>
+      </div>
+      <div class="gi rv" data-c="weddings">
+        <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=700&q=80" alt="Wedding Reception" loading="lazy"/>
+        <div class="gi-overlay"><i class="fas fa-expand"></i><span>Wedding Reception</span></div>
+      </div>
+      <div class="gi rv" data-c="college">
+        <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?w=700&q=80" alt="College Fest" loading="lazy"/>
+        <div class="gi-overlay"><i class="fas fa-expand"></i><span>College Fest</span></div>
+      </div>
+      <div class="gi rv" data-c="parties">
+        <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=700&q=80" alt="DJ Night" loading="lazy"/>
+        <div class="gi-overlay"><i class="fas fa-expand"></i><span>DJ Night</span></div>
+      </div>
+      <div class="gi rv" data-c="corporate">
+        <img src="https://images.unsplash.com/photo-1560523159-6b681a1e1852?w=700&q=80" alt="Product Launch" loading="lazy"/>
+        <div class="gi-overlay"><i class="fas fa-expand"></i><span>Product Launch</span></div>
+      </div>
+      <div class="gi rv" data-c="college">
+        <img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?w=700&q=80" alt="Cultural Night" loading="lazy"/>
+        <div class="gi-overlay"><i class="fas fa-expand"></i><span>Cultural Night</span></div>
+      </div>
+      <div class="gi rv" data-c="weddings">
+        <img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?w=700&q=80" alt="Floral Decor" loading="lazy"/>
+        <div class="gi-overlay"><i class="fas fa-expand"></i><span>Floral Décor</span></div>
+      </div>
+      <div class="gi rv" data-c="parties">
+        <img src="https://images.unsplash.com/photo-1504196606672-aef5c9cefc92?w=700&q=80" alt="Grand Celebration" loading="lazy"/>
+        <div class="gi-overlay"><i class="fas fa-expand"></i><span>Grand Celebration</span></div>
+      </div>
+      <div class="gi rv" data-c="corporate">
+        <img src="https://images.unsplash.com/photo-1475721027785-f74eccf877e2?w=700&q=80" alt="Business Conference" loading="lazy"/>
+        <div class="gi-overlay"><i class="fas fa-expand"></i><span>Business Conference</span></div>
+      </div>
+      <div class="gi rv" data-c="college">
+        <img src="https://images.unsplash.com/photo-1429962714451-bb934ecdc4ec?w=700&q=80" alt="Music Concert" loading="lazy"/>
+        <div class="gi-overlay"><i class="fas fa-expand"></i><span>Music Concert</span></div>
+      </div>
+    </div>
+
+    <!-- Videos -->
+    <div class="videos-section rv">
+      <h3 class="videos-title">Event <em>Highlights</em></h3>
+      <div class="vgrid">
+        <div class="vwrap">
+          <iframe src="https://www.youtube.com/embed/tgbNymZ7vqY" title="Wedding Highlights"
+            frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+          <div class="vlabel">✦ Wedding Highlights 2024</div>
+        </div>
+        <div class="vwrap">
+          <iframe src="https://www.youtube.com/embed/aqz-KE-bpKQ" title="Corporate Event"
+            frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+          <div class="vlabel">✦ Corporate Summit Recap</div>
+        </div>
+        <div class="vwrap">
+          <iframe src="https://www.youtube.com/embed/M7lc1UVf-VE" title="College Fest"
+            frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+          <div class="vlabel">✦ College Fest Montage</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ ABOUT ══════════ -->
+<section class="about section" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-left rv">
+        <span class="stag">Our Story</span>
+        <h2 class="stitle">The Vision Behind<br/><em>Every Magic Moment</em></h2>
+        <p class="about-desc">Vruksha is a passionate collective of creative minds, technical wizards, and seasoned event professionals. Based in India, we bring together design expertise, media production, and flawless event execution under one roof.</p>
+        <p class="about-desc">From grand weddings and corporate summits to vibrant college fests and intimate celebrations — we pour our heart into every event we touch. With 8+ years of experience and 500+ events delivered, we are the team you can trust.</p>
+        <div class="about-pillars">
+          <div class="pillar"><i class="fas fa-lightbulb"></i><span>Creativity</span></div>
+          <div class="pillar"><i class="fas fa-users"></i><span>Teamwork</span></div>
+          <div class="pillar"><i class="fas fa-microchip"></i><span>Technical Excellence</span></div>
+          <div class="pillar"><i class="fas fa-star"></i><span>Flawless Execution</span></div>
+        </div>
+      </div>
+      <div class="about-visual rv" data-d="2">
+        <div class="about-3d-wrap">
+          <div class="about-3d-card">
+            <div class="about-values">
+              <div class="about-value-item">
+                <div class="avi-icon gold"><i class="fas fa-gem"></i></div>
+                <div class="avi-text">
+                  <h4>Premium Quality</h4>
+                  <p>Every element curated to the highest standards — no compromises, only excellence.</p>
+                </div>
+              </div>
+              <div class="about-value-item">
+                <div class="avi-icon neon"><i class="fas fa-paint-brush"></i></div>
+                <div class="avi-text">
+                  <h4>Creative Vision</h4>
+                  <p>We transform your ideas into breathtaking experiences with bold, innovative design.</p>
+                </div>
+              </div>
+              <div class="about-value-item">
+                <div class="avi-icon teal"><i class="fas fa-shield-alt"></i></div>
+                <div class="avi-text">
+                  <h4>Trusted Reliability</h4>
+                  <p>500+ events delivered on time and on budget — your trust drives everything we do.</p>
+                </div>
+              </div>
+              <div class="about-value-item">
+                <div class="avi-icon rose"><i class="fas fa-heart"></i></div>
+                <div class="avi-text">
+                  <h4>Passion &amp; Dedication</h4>
+                  <p>We don't just plan events — we create memories that last a lifetime.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ CONTACT ══════════ -->
+<section class="contact section" id="contact">
+  <div class="container">
+    <div class="sh rv">
+      <span class="stag">Let's Connect</span>
+      <h2 class="stitle">Get In <em>Touch</em></h2>
+      <p class="sdesc">Ready to plan your next event? Reach out — we'd love to make it unforgettable.</p>
+    </div>
+    <div class="contact-wrap rv">
+      <div class="contact-cards">
+        <a href="tel:+91XXXXXXXXXX" class="ccard phone">
+          <div class="ccard-icon"><i class="fas fa-phone-alt"></i></div>
+          <div class="ccard-body">
+            <span class="ccard-label">Call Us</span>
+            <span class="ccard-value">+91 XXXX-XXXXXX</span>
+          </div>
+          <i class="fas fa-arrow-right ccard-arrow"></i>
+        </a>
+        <a href="mailto:hello@vruksha.in" class="ccard email">
+          <div class="ccard-icon"><i class="fas fa-envelope"></i></div>
+          <div class="ccard-body">
+            <span class="ccard-label">Email Us</span>
+            <span class="ccard-value">hello@vruksha.in</span>
+          </div>
+          <i class="fas fa-arrow-right ccard-arrow"></i>
+        </a>
+        <a href="https://wa.me/91XXXXXXXXXX" target="_blank" rel="noopener noreferrer" class="ccard wa">
+          <div class="ccard-icon"><i class="fab fa-whatsapp"></i></div>
+          <div class="ccard-body">
+            <span class="ccard-label">WhatsApp Chat</span>
+            <span class="ccard-value">+91 XXXX-XXXXXX</span>
+          </div>
+          <i class="fas fa-arrow-right ccard-arrow"></i>
+        </a>
+        <a href="https://instagram.com/vruksha" target="_blank" rel="noopener noreferrer" class="ccard ig">
+          <div class="ccard-icon"><i class="fab fa-instagram"></i></div>
+          <div class="ccard-body">
+            <span class="ccard-label">Instagram</span>
+            <span class="ccard-value">@vruksha</span>
+          </div>
+          <i class="fas fa-arrow-right ccard-arrow"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ FOOTER ══════════ -->
+<footer class="footer">
+  <div class="footer-top">
+    <div class="container footer-grid">
+      <div class="fbrand">
+        <a href="#home" class="nlogo">
+          <span class="nlogo-icon">✦</span>
+          <span>Vruksha</span>
+        </a>
+        <p>India's premier event management and media production company — crafting unforgettable experiences since 2016.</p>
+        <div class="fsoc">
+          <a href="https://instagram.com/vruksha" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="https://youtube.com/@vruksha" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          <a href="https://wa.me/91XXXXXXXXXX" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="flc">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="flc">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Event Planning</a></li>
+          <li><a href="#services">Photography</a></li>
+          <li><a href="#services">Videography</a></li>
+          <li><a href="#services">DJ &amp; Sound</a></li>
+          <li><a href="#services">Catering</a></li>
+        </ul>
+      </div>
+      <div class="flc">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+91XXXXXXXXXX"><i class="fas fa-phone-alt"></i> +91 XXXX-XXXXXX</a></li>
+          <li><a href="mailto:hello@vruksha.in"><i class="fas fa-envelope"></i> hello@vruksha.in</a></li>
+          <li><a href="https://wa.me/91XXXXXXXXXX" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i> WhatsApp Us</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bot">
+    <div class="container">
+      <p>&copy; 2025 <strong>Vruksha</strong>. All rights reserved. Made with <span class="heart">&#9829;</span> in India.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- LIGHTBOX -->
+<div class="lbbd" id="lbbd" role="dialog" aria-modal="true" aria-label="Image lightbox"></div>
+<div class="lb" id="lb">
+  <button class="lbx" id="lbx" aria-label="Close lightbox"><i class="fas fa-times"></i></button>
+  <button class="lbp" id="lbp" aria-label="Previous image"><i class="fas fa-chevron-left"></i></button>
+  <button class="lbn" id="lbn" aria-label="Next image"><i class="fas fa-chevron-right"></i></button>
+  <div class="lbc"><img src="" alt="" id="lbimg"/><p id="lbcap"></p></div>
+</div>
+
+<!-- Back to Top -->
+<button class="btt" id="btt" aria-label="Back to top"><i class="fas fa-chevron-up"></i></button>
+
+<script>
+(function () {
+  'use strict';
+
+  /* ── DOM Refs ── */
+  const navbar    = document.getElementById('navbar');
+  const hbgBtn    = document.getElementById('hbg');
+  const nlinksEl  = document.getElementById('nlinks');
+  const bttBtn    = document.getElementById('btt');
+  const lb        = document.getElementById('lb');
+  const lbbd      = document.getElementById('lbbd');
+  const lbimg     = document.getElementById('lbimg');
+  const lbcap     = document.getElementById('lbcap');
+  const lbxBtn    = document.getElementById('lbx');
+  const lbpBtn    = document.getElementById('lbp');
+  const lbnBtn    = document.getElementById('lbn');
+  const sections  = document.querySelectorAll('section[id]');
+  const allNl     = document.querySelectorAll('.nl');
+  const galleryItems = document.querySelectorAll('.gi');
+
+  let lbIdx = 0, lbItems = [];
+
+  /* ── 1. HERO SLIDESHOW ── */
+  const slides   = document.querySelectorAll('.hero-slide');
+  const dotsWrap = document.getElementById('slideDots');
+  let slideIdx   = 0, slideTimer;
+
+  slides.forEach(function (_, i) {
+    var d = document.createElement('button');
+    d.className = 'dot' + (i === 0 ? ' active' : '');
+    d.setAttribute('aria-label', 'Slide ' + (i + 1));
+    d.addEventListener('click', function () { goSlide(i); });
+    dotsWrap.appendChild(d);
+  });
+
+  function goSlide(n) {
+    slides[slideIdx].classList.remove('active');
+    dotsWrap.children[slideIdx].classList.remove('active');
+    slideIdx = (n + slides.length) % slides.length;
+    slides[slideIdx].classList.add('active');
+    dotsWrap.children[slideIdx].classList.add('active');
+    clearInterval(slideTimer);
+    slideTimer = setInterval(function () { goSlide(slideIdx + 1); }, 5500);
+  }
+  slideTimer = setInterval(function () { goSlide(slideIdx + 1); }, 5500);
+
+  /* ── 2. CANVAS PARTICLES ── */
+  var canvas = document.getElementById('ptcCanvas');
+  if (canvas) {
+    var ctx = canvas.getContext('2d');
+    var particles = [];
+    var colors = ['#d4af37', '#c084fc', '#f0d060', '#9333ea', 'rgba(255,255,255,0.7)'];
+
+    function resizeCanvas() {
+      canvas.width  = window.innerWidth;
+      canvas.height = window.innerHeight;
+    }
+    resizeCanvas();
+    window.addEventListener('resize', resizeCanvas, { passive: true });
+
+    for (var i = 0; i < 30; i++) {
+      particles.push({
+        x: Math.random() * window.innerWidth,
+        y: Math.random() * window.innerHeight,
+        r: Math.random() * 2.5 + 0.5,
+        speed: Math.random() * 0.5 + 0.2,
+        color: colors[Math.floor(Math.random() * colors.length)],
+        opacity: Math.random() * 0.6 + 0.1
+      });
+    }
+
+    function animateParticles() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      particles.forEach(function (p) {
+        p.y -= p.speed;
+        if (p.y < -10) { p.y = canvas.height + 10; p.x = Math.random() * canvas.width; }
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+        ctx.fillStyle = p.color;
+        ctx.globalAlpha = p.opacity;
+        ctx.fill();
+      });
+      ctx.globalAlpha = 1;
+      requestAnimationFrame(animateParticles);
+    }
+    animateParticles();
+  }
+
+  /* ── 3. NAVBAR SCROLL + ACTIVE LINK ── */
+  function onScroll() {
+    navbar.classList.toggle('scrolled', window.scrollY > 55);
+    bttBtn.classList.toggle('on', window.scrollY > 400);
+    var cur = '';
+    sections.forEach(function (s) {
+      if (window.scrollY >= s.offsetTop - 140) cur = s.id;
+    });
+    allNl.forEach(function (l) {
+      l.classList.toggle('active', l.getAttribute('href') === '#' + cur);
+    });
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  /* ── 4. HAMBURGER ── */
+  hbgBtn.addEventListener('click', function () {
+    var isOpen = hbgBtn.classList.toggle('open');
+    nlinksEl.classList.toggle('open', isOpen);
+    document.body.style.overflow = isOpen ? 'hidden' : '';
+    hbgBtn.setAttribute('aria-expanded', String(isOpen));
+  });
+  allNl.forEach(function (l) {
+    l.addEventListener('click', function () {
+      hbgBtn.classList.remove('open');
+      nlinksEl.classList.remove('open');
+      document.body.style.overflow = '';
+      hbgBtn.setAttribute('aria-expanded', 'false');
+    });
+  });
+
+  /* ── 5. SCROLL REVEAL ── */
+  var rvObs = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) {
+        e.target.classList.add('vis');
+        rvObs.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+  document.querySelectorAll('.rv').forEach(function (el) { rvObs.observe(el); });
+
+  /* ── 6. COUNTER ANIMATION ── */
+  function animateCount(el, target, duration) {
+    var start = 0;
+    var startTime = null;
+    function step(ts) {
+      if (!startTime) startTime = ts;
+      var progress = Math.min((ts - startTime) / duration, 1);
+      el.textContent = Math.floor(progress * target);
+      if (progress < 1) requestAnimationFrame(step);
+      else el.textContent = target;
+    }
+    requestAnimationFrame(step);
+  }
+
+  var heroCountDone  = false;
+  var bandCountDone  = false;
+
+  var heroSec = document.getElementById('home');
+  if (heroSec) {
+    var heroCountObs = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting && !heroCountDone) {
+          heroCountDone = true;
+          document.querySelectorAll('.ctr').forEach(function (c) {
+            animateCount(c, +c.getAttribute('data-t'), 2000);
+          });
+        }
+      });
+    }, { threshold: 0.4 });
+    heroCountObs.observe(heroSec);
+  }
+
+  var bandEl = document.querySelector('.stats-band');
+  if (bandEl) {
+    var bandObs = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting && !bandCountDone) {
+          bandCountDone = true;
+          document.querySelectorAll('.ctr2').forEach(function (c) {
+            animateCount(c, +c.getAttribute('data-t'), 2000);
+          });
+        }
+      });
+    }, { threshold: 0.3 });
+    bandObs.observe(bandEl);
+  }
+
+  /* ── 7. GALLERY FILTER ── */
+  document.querySelectorAll('.fbtn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      document.querySelectorAll('.fbtn').forEach(function (b) { b.classList.remove('active'); });
+      btn.classList.add('active');
+      var f = btn.getAttribute('data-f');
+      galleryItems.forEach(function (gi) {
+        var show = f === 'all' || gi.getAttribute('data-c') === f;
+        gi.classList.toggle('hidden', !show);
+      });
+    });
+  });
+
+  /* ── 8. LIGHTBOX ── */
+  function getVisible() { return Array.from(galleryItems).filter(function (g) { return !g.classList.contains('hidden'); }); }
+
+  function openLB(idx) {
+    lbItems = getVisible();
+    lbIdx = idx;
+    showLB();
+    lb.classList.add('on');
+    lbbd.classList.add('on');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeLB() {
+    lb.classList.remove('on');
+    lbbd.classList.remove('on');
+    document.body.style.overflow = '';
+  }
+  function showLB() {
+    var gi = lbItems[lbIdx];
+    if (!gi) return;
+    lbimg.src = gi.querySelector('img').src;
+    lbimg.alt = gi.querySelector('img').alt;
+    var span = gi.querySelector('span');
+    lbcap.textContent = span ? span.textContent : '';
+  }
+
+  galleryItems.forEach(function (gi, i) {
+    gi.addEventListener('click', function () {
+      lbItems = getVisible();
+      var vi = lbItems.indexOf(gi);
+      openLB(vi >= 0 ? vi : 0);
+    });
+  });
+  lbxBtn.addEventListener('click', closeLB);
+  lbbd.addEventListener('click', closeLB);
+  lbpBtn.addEventListener('click', function () { lbIdx = (lbIdx - 1 + lbItems.length) % lbItems.length; showLB(); });
+  lbnBtn.addEventListener('click', function () { lbIdx = (lbIdx + 1) % lbItems.length; showLB(); });
+  document.addEventListener('keydown', function (e) {
+    if (!lb.classList.contains('on')) return;
+    if (e.key === 'Escape') closeLB();
+    if (e.key === 'ArrowLeft') lbpBtn.click();
+    if (e.key === 'ArrowRight') lbnBtn.click();
+  });
+
+  /* ── 9. BACK TO TOP ── */
+  bttBtn.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+
+  /* ── 10. SERVICE CARD 3D TILT ── */
+  document.querySelectorAll('.scard').forEach(function (card) {
+    card.addEventListener('mousemove', function (e) {
+      var r = card.getBoundingClientRect();
+      var x = e.clientX - r.left - r.width / 2;
+      var y = e.clientY - r.top - r.height / 2;
+      card.style.transform = 'translateY(-10px) rotateX(' + (-(y / r.height) * 9) + 'deg) rotateY(' + ((x / r.width) * 9) + 'deg)';
+    });
+    card.addEventListener('mouseleave', function () { card.style.transform = ''; });
+  });
+
+  /* ── 11. CURSOR GLOW (desktop only) ── */
+  if (window.matchMedia('(pointer:fine)').matches && window.innerWidth > 1024) {
+    var g = document.createElement('div');
+    Object.assign(g.style, {
+      position: 'fixed', width: '320px', height: '320px', borderRadius: '50%',
+      background: 'radial-gradient(circle,rgba(212,175,55,.06) 0%,transparent 70%)',
+      pointerEvents: 'none', zIndex: '0',
+      transform: 'translate(-50%,-50%)',
+      transition: 'left .1s ease, top .1s ease',
+      willChange: 'left,top', mixBlendMode: 'screen'
+    });
+    document.body.appendChild(g);
+    document.addEventListener('mousemove', function (e) {
+      g.style.left = e.clientX + 'px';
+      g.style.top  = e.clientY + 'px';
+    }, { passive: true });
+  }
+
+  /* ── 12. SMOOTH ANCHOR SCROLL ── */
+  document.querySelectorAll('a[href^="#"]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      var target = document.querySelector(a.getAttribute('href'));
+      if (target) {
+        e.preventDefault();
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+  });
+
+  /* ── 13. ABOUT 3D CARD MOUSE PARALLAX ── */
+  var card3d = document.querySelector('.about-3d-card');
+  if (card3d && window.innerWidth > 1024) {
+    card3d.parentElement.addEventListener('mousemove', function (e) {
+      var r = card3d.getBoundingClientRect();
+      var x = (e.clientX - r.left - r.width / 2) / r.width;
+      var y = (e.clientY - r.top - r.height / 2) / r.height;
+      card3d.style.transform = 'rotateY(' + (x * 12) + 'deg) rotateX(' + (-y * 6) + 'deg) translateZ(0)';
+    });
+    card3d.parentElement.addEventListener('mouseleave', function () {
+      card3d.style.transform = 'rotateY(-8deg) rotateX(4deg)';
+    });
+  }
+
+})();
+</script>
+</body>
+</html>
